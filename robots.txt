@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://makhailya.github.io/massage_site/sitemap.xml
+Sitemap: https://makhailya.github.io/repair_site/sitemap.xml
