@@ -3,3 +3,5 @@ Allow: /
 
 Sitemap: https://makhailya.github.io/massage_site/sitemap.xml
 Sitemap: https://makhailya.github.io/repair_site/sitemap.xml
+Sitemap: https://makhailya.github.io/sadovod-site/sitemap.xml
+Sitemap: https://makhailya.github.io/sitemap.xml
